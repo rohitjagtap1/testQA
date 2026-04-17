@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-05T23:08:52 IST" name="Default suite" finished-at="2026-02-05T23:09:41 IST" duration-ms="48817">
+    <groups>
+    </groups>
+    <test started-at="2026-02-05T23:08:52 IST" name="Default test" finished-at="2026-02-05T23:09:41 IST" duration-ms="48817">
+      <class name="tests.LoginAndUploadTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginAndUploadTest@77f1baf5]" started-at="2026-02-05T23:08:52 IST" name="setup" finished-at="2026-02-05T23:08:57 IST" duration-ms="5174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="launch()[pri:0, instance:tests.LoginAndUploadTest@77f1baf5]" started-at="2026-02-05T23:08:57 IST" name="launch" finished-at="2026-02-05T23:09:04 IST" duration-ms="6704" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="loginAndUploadProduct(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginAndUploadTest@77f1baf5]" started-at="2026-02-05T23:09:04 IST" name="loginAndUploadProduct" data-provider="loginData" finished-at="2026-02-05T23:09:18 IST" duration-ms="14390" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pavan.kulkarni+11@infoteksoftware.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndUploadProduct -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.LoginAndUploadTest@77f1baf5]" started-at="2026-02-05T23:09:18 IST" name="close" finished-at="2026-02-05T23:09:20 IST" duration-ms="1757" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginAndUploadTest@77f1baf5]" started-at="2026-02-05T23:09:20 IST" name="tearDown" finished-at="2026-02-05T23:09:20 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginAndUploadTest@77f1baf5]" started-at="2026-02-05T23:09:20 IST" name="setup" finished-at="2026-02-05T23:09:25 IST" duration-ms="5511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="launch()[pri:0, instance:tests.LoginAndUploadTest@77f1baf5]" started-at="2026-02-05T23:09:25 IST" name="launch" finished-at="2026-02-05T23:09:36 IST" duration-ms="10479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="loginAndUploadProduct(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginAndUploadTest@77f1baf5]" started-at="2026-02-05T23:09:36 IST" name="loginAndUploadProduct" data-provider="loginData" finished-at="2026-02-05T23:09:39 IST" duration-ms="3166" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[invaliduser@test.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrongpass]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndUploadProduct -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.LoginAndUploadTest@77f1baf5]" started-at="2026-02-05T23:09:39 IST" name="close" finished-at="2026-02-05T23:09:41 IST" duration-ms="1527" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginAndUploadTest@77f1baf5]" started-at="2026-02-05T23:09:41 IST" name="tearDown" finished-at="2026-02-05T23:09:41 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginAndUploadTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
